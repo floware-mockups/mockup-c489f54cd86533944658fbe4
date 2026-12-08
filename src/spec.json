@@ -1,0 +1,311 @@
+{
+  "title": "Monitoraggio dei consumi energetici",
+  "description": "Controllo mensile dei consumi degli edifici pubblici, con andamento, confronti e interventi di efficientamento su dati di fantasia.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "consumi-mensili",
+      "title": "Andamento mensile",
+      "description": "Riepilogo dei consumi per mese ed edificio; il grafico mostra l’andamento aggregato e il confronto tra sedi.",
+      "metrics": [
+        {
+          "label": "Consumo del mese",
+          "value": "18.420 kWh"
+        },
+        {
+          "label": "Variazione mensile",
+          "value": "−6,2%"
+        },
+        {
+          "label": "Edifici monitorati",
+          "value": "8"
+        },
+        {
+          "label": "Edifici sotto obiettivo",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Mese",
+        "Edificio",
+        "Zona",
+        "Consumo (kWh)",
+        "Variazione mensile",
+        "Esito obiettivo"
+      ],
+      "rows": [
+        [
+          "01/03/2025",
+          "Palazzo Lumo",
+          "Riva",
+          "2.180",
+          "−4,1%",
+          "Raggiunto"
+        ],
+        [
+          "01/03/2025",
+          "Scuola Nubi",
+          "Colle",
+          "3.420",
+          "−7,3%",
+          "Raggiunto"
+        ],
+        [
+          "01/03/2025",
+          "Biblioteca Vela",
+          "Centro",
+          "1.260",
+          "−2,8%",
+          "Raggiunto"
+        ],
+        [
+          "01/03/2025",
+          "Palestra Brina",
+          "Riva",
+          "2.740",
+          "+1,2%",
+          "Da verificare"
+        ],
+        [
+          "01/03/2025",
+          "Archivio Timo",
+          "Centro",
+          "1.030",
+          "−5,0%",
+          "Raggiunto"
+        ],
+        [
+          "01/03/2025",
+          "Centro Civico Selce",
+          "Colle",
+          "2.360",
+          "−8,4%",
+          "Raggiunto"
+        ],
+        [
+          "01/03/2025",
+          "Nido Fiocco",
+          "Riva",
+          "1.480",
+          "+2,1%",
+          "Da verificare"
+        ],
+        [
+          "01/03/2025",
+          "Deposito Quarzo",
+          "Piana",
+          "3.950",
+          "−9,1%",
+          "Raggiunto"
+        ]
+      ],
+      "form": [
+        "Mese",
+        "Edificio",
+        "Zona",
+        "Consumo (kWh)",
+        "Variazione mensile",
+        "Esito obiettivo"
+      ]
+    },
+    {
+      "id": "edifici-monitorati",
+      "title": "Edifici monitorati",
+      "description": "Elenco delle sedi incluse nel monitoraggio, con superficie, consumi di riferimento e responsabile tecnico di fantasia.",
+      "metrics": [
+        {
+          "label": "Sedi attive",
+          "value": "8"
+        },
+        {
+          "label": "Superficie totale",
+          "value": "12.460 m2"
+        }
+      ],
+      "columns": [
+        "Edificio",
+        "Categoria",
+        "Zona",
+        "Superficie (m2)",
+        "Consumo annuo di riferimento (kWh)",
+        "Stato monitoraggio"
+      ],
+      "rows": [
+        [
+          "Palazzo Lumo",
+          "Uffici",
+          "Riva",
+          "1.840",
+          "31.200",
+          "Attivo"
+        ],
+        [
+          "Scuola Nubi",
+          "Istruzione",
+          "Colle",
+          "2.760",
+          "48.600",
+          "Attivo"
+        ],
+        [
+          "Biblioteca Vela",
+          "Cultura",
+          "Centro",
+          "940",
+          "18.900",
+          "Attivo"
+        ],
+        [
+          "Palestra Brina",
+          "Sport",
+          "Riva",
+          "1.520",
+          "36.100",
+          "Attivo"
+        ],
+        [
+          "Archivio Timo",
+          "Uffici",
+          "Centro",
+          "680",
+          "14.400",
+          "Attivo"
+        ],
+        [
+          "Centro Civico Selce",
+          "Servizi",
+          "Colle",
+          "1.310",
+          "29.700",
+          "Attivo"
+        ],
+        [
+          "Nido Fiocco",
+          "Istruzione",
+          "Riva",
+          "890",
+          "21.800",
+          "Attivo"
+        ],
+        [
+          "Deposito Quarzo",
+          "Logistica",
+          "Piana",
+          "2.520",
+          "42.300",
+          "Attivo"
+        ]
+      ],
+      "form": [
+        "Edificio",
+        "Categoria",
+        "Zona",
+        "Superficie (m2)",
+        "Consumo annuo di riferimento (kWh)",
+        "Stato monitoraggio"
+      ]
+    },
+    {
+      "id": "interventi-energetici",
+      "title": "Interventi di efficientamento",
+      "description": "Azioni pianificate e concluse per ridurre i consumi delle sedi monitorate.",
+      "metrics": [
+        {
+          "label": "Interventi registrati",
+          "value": "8"
+        },
+        {
+          "label": "Completati",
+          "value": "4"
+        },
+        {
+          "label": "Risparmio stimato",
+          "value": "12.600 kWh"
+        }
+      ],
+      "columns": [
+        "Intervento",
+        "Edificio",
+        "Categoria",
+        "Stato",
+        "Risparmio stimato (kWh/anno)",
+        "Data obiettivo"
+      ],
+      "rows": [
+        [
+          "Regolazione caldaia",
+          "Palazzo Lumo",
+          "Riscaldamento",
+          "Completato",
+          "1.800",
+          "15/02/2025"
+        ],
+        [
+          "Sostituzione illuminazione",
+          "Scuola Nubi",
+          "Illuminazione",
+          "In corso",
+          "2.400",
+          "30/04/2025"
+        ],
+        [
+          "Sensori di presenza",
+          "Biblioteca Vela",
+          "Illuminazione",
+          "Completato",
+          "760",
+          "20/01/2025"
+        ],
+        [
+          "Ottimizzazione orari",
+          "Palestra Brina",
+          "Climatizzazione",
+          "Pianificato",
+          "1.450",
+          "15/05/2025"
+        ],
+        [
+          "Isolamento tubazioni",
+          "Archivio Timo",
+          "Riscaldamento",
+          "Completato",
+          "920",
+          "28/02/2025"
+        ],
+        [
+          "Valvole termostatiche",
+          "Centro Civico Selce",
+          "Riscaldamento",
+          "In corso",
+          "1.700",
+          "10/04/2025"
+        ],
+        [
+          "Schermature solari",
+          "Nido Fiocco",
+          "Climatizzazione",
+          "Pianificato",
+          "1.100",
+          "30/06/2025"
+        ],
+        [
+          "Verifica regolazione",
+          "Deposito Quarzo",
+          "Riscaldamento",
+          "Completato",
+          "2.470",
+          "05/03/2025"
+        ]
+      ],
+      "form": [
+        "Intervento",
+        "Edificio",
+        "Categoria",
+        "Stato",
+        "Risparmio stimato (kWh/anno)",
+        "Data obiettivo"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
